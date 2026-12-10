@@ -12,9 +12,8 @@
 </p>
 
 <p align="center">
-  <a href="https://soft.makanstudios.net"><img src="https://img.shields.io/badge/الموقع-soft.makanstudios.net-e8650f?style=for-the-badge" alt="الموقع"></a>
-  <a href="https://wa.me/9647743646109"><img src="https://img.shields.io/badge/واتساب-25d366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="واتساب"></a>
-  <img src="https://img.shields.io/badge/بغداد-الوزيرية-1c1410?style=for-the-badge" alt="بغداد - الوزيرية">
+  <a href="https://soft.makanstudios.net"><img src="https://img.shields.io/badge/soft.makanstudios.net-e8650f?style=for-the-badge&logo=safari&logoColor=white" alt="soft.makanstudios.net"></a>
+  <a href="https://wa.me/9647743646109"><img src="https://img.shields.io/badge/WhatsApp-%2B964%20774%20364%206109-25d366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
 </p>
 
 ---
@@ -45,7 +44,7 @@
 
 ## تواصل ويانا
 
-- واتساب: [<bdi dir="ltr">+964 774 364 6109</bdi>](https://wa.me/9647743646109)
+- واتساب: [‪+964 774 364 6109‬](https://wa.me/9647743646109)
 - الموقع: [soft.makanstudios.net](https://soft.makanstudios.net)
 - العنوان: الوزيرية، بغداد، العراق
 
