@@ -1,19 +1,12 @@
 <p align="center">
-  <img src="banner.svg" alt="مكان للبرمجيات" width="100%">
+  <img src="banner.png" alt="مكان للبرمجيات" width="100%">
 </p>
 
 <div dir="rtl">
 
-<h1 align="center">مكان للبرمجيات</h1>
-
 <p align="center">
-نسوي تطبيقات وأنظمة تحلّ مشاكل شغلك اليومية.<br>
-سعر واضح تدفعه مرة وحدة، بدون نسب ولا اشتراكات مخفية.
-</p>
-
-<p align="center">
-  <a href="https://soft.makanstudios.net"><img src="https://img.shields.io/badge/soft.makanstudios.net-e8650f?style=for-the-badge&logo=safari&logoColor=white" alt="soft.makanstudios.net"></a>
-  <a href="https://wa.me/9647743646109"><img src="https://img.shields.io/badge/WhatsApp-%2B964%20774%20364%206109-25d366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
+  <a href="https://soft.makanstudios.net"><img src="https://img.shields.io/badge/-soft.makanstudios.net-e8650f?style=for-the-badge&logo=safari&logoColor=white" alt="soft.makanstudios.net"></a>
+  <a href="https://wa.me/9647743646109"><img src="https://img.shields.io/badge/-%2B964%20774%20364%206109-25d366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
 </p>
 
 ---
